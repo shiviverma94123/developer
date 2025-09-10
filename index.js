@@ -39,3 +39,6 @@
 
 // console.log(obj3);
 
+const test = () => {
+    console.log("hello");
+};
